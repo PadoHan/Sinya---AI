@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python app.py)",
+      "Bash(npx create-next-app@14 sinya-web --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npx next:*)",
+      "Bash(start cmd:*)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''app.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''OK''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''app.py'',encoding=''utf-8''\\).read\\(\\)\\); print\\(''OK''\\)\")",
+      "Bash(python -m pip install ddgs)",
+      "Bash(python -c ':*)",
+      "Bash(cat \"C:/Users/sonfl/OneDrive/Desktop/My AI/sinya-web/src/lib/\"*.ts)",
+      "Bash(npx tsc:*)",
+      "Bash(tasklist)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('app.py', encoding='utf-8'\\).read\\(\\)\\); print\\('✅ 문법 OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('app.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python)",
+      "Bash(python replace_auto.py)",
+      "Bash(del \"C:/Users/sonfl/OneDrive/Desktop/My AI/replace_auto.py\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('sinya_tools.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python sinya_data_gen.py --target 1000)",
+      "Bash(python sinya_data_gen.py --target 1000 --resume)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('sinya_data_gen.py',encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python sinya_data_gen.py --full --resume)",
+      "Bash(python sinya_data_gen.py --test)",
+      "Bash(python -m py_compile sinya_token_optimizer.py)",
+      "Bash(python -m py_compile app.py)",
+      "Bash(python -m py_compile sinya_thick_wrapper.py)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('sinya_harness.py', encoding='utf-8'\\).read\\(\\)\\); print\\('sinya_harness.py ✅ 문법 OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('sinya_harness.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python -m tests.run_all)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)"
+    ]
+  }
+}

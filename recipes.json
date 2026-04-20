@@ -1,0 +1,141 @@
+{
+  "사운드_볼륨_50으로_조정": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 500,
+        "y": 435
+      },
+      {
+        "action": "click",
+        "x": 694,
+        "y": 655
+      },
+      {
+        "action": "click",
+        "x": 694,
+        "y": 655
+      },
+      {
+        "action": "click",
+        "x": 803,
+        "y": 651
+      }
+    ],
+    "learned": "2026-04-04 02:21",
+    "resolution": [
+      2880,
+      1800
+    ]
+  },
+  "동영상/음악_재생": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 545,
+        "y": 286
+      },
+      {
+        "action": "click",
+        "x": 424,
+        "y": 285
+      },
+      {
+        "action": "click",
+        "x": 424,
+        "y": 285
+      },
+      {
+        "action": "click",
+        "x": 545,
+        "y": 287
+      },
+      {
+        "action": "click",
+        "x": 424,
+        "y": 286
+      },
+      {
+        "action": "key",
+        "key": "escape"
+      },
+      {
+        "action": "click",
+        "x": 349,
+        "y": 100
+      },
+      {
+        "action": "click",
+        "x": 411,
+        "y": 440
+      }
+    ],
+    "learned": "2026-04-04 03:39",
+    "resolution": [
+      2880,
+      1800
+    ]
+  },
+  "Toxic_till_the_end_틀어줘": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 1100,
+        "y": 475
+      },
+      {
+        "action": "click",
+        "x": 1093,
+        "y": 475
+      },
+      {
+        "action": "click",
+        "x": 1100,
+        "y": 475
+      },
+      {
+        "action": "click",
+        "x": 625,
+        "y": 845
+      },
+      {
+        "action": "click",
+        "x": 879,
+        "y": 845
+      }
+    ],
+    "learned": "2026-04-04 04:23",
+    "resolution": [
+      2880,
+      1800
+    ]
+  },
+  "볼륨_50으로_조정": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 500,
+        "y": 435
+      }
+    ],
+    "learned": "2026-04-10 10:38",
+    "resolution": [
+      2880,
+      1800
+    ]
+  },
+  "volume_50": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 500,
+        "y": 435
+      }
+    ],
+    "learned": "2026-04-10 10:38",
+    "resolution": [
+      2880,
+      1800
+    ]
+  }
+}

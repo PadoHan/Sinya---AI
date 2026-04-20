@@ -1,0 +1,72 @@
+{
+  "baa10c3004": {
+    "action": "os_control",
+    "type": "앱_열기",
+    "template": "크롬 열어줘",
+    "count": 1,
+    "avg_time_ms": 250,
+    "last_seen": "2026-04-10",
+    "sources": {
+      "UI": 1
+    },
+    "context_hints": [
+      "크롬"
+    ]
+  },
+  "dd9a7d6afd": {
+    "action": "os_control",
+    "type": "앱_열기",
+    "template": "카카오톡 켜줘",
+    "count": 1,
+    "avg_time_ms": 180,
+    "last_seen": "2026-04-10",
+    "sources": {
+      "텔레그램": 1
+    },
+    "context_hints": [
+      "카카오톡"
+    ]
+  },
+  "922c9e2f64": {
+    "action": "computer_use",
+    "type": "음악_재생",
+    "template": "유튜브 틀어줘",
+    "count": 1,
+    "avg_time_ms": 920,
+    "last_seen": "2026-04-10",
+    "sources": {
+      "UI": 1
+    },
+    "context_hints": [
+      "유튜브"
+    ]
+  },
+  "a7214fa52c": {
+    "action": "os_control",
+    "type": "기타",
+    "template": "chrome open",
+    "count": 1,
+    "avg_time_ms": 250,
+    "last_seen": "2026-04-10",
+    "sources": {
+      "UI": 1
+    },
+    "context_hints": [
+      "chrome"
+    ]
+  },
+  "1465031cba": {
+    "action": "os_control",
+    "type": "기타",
+    "template": "kakao open",
+    "count": 1,
+    "avg_time_ms": 180,
+    "last_seen": "2026-04-10",
+    "sources": {
+      "TG": 1
+    },
+    "context_hints": [
+      "kakao"
+    ]
+  }
+}

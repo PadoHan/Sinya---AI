@@ -1,0 +1,92 @@
+# ============================================================
+# SinYa AI — .gitignore
+# ============================================================
+
+# --- API 키 / 설정 (절대 금지) ---
+sinya_config.json
+.env
+*.key
+*.secret
+
+# --- 개인 데이터 ---
+memory.json
+memory.db
+user_profile.json
+user_preferences.json
+personalization.json
+user_language_patterns.json
+proactive_patterns.json
+sync_state.json
+revenue.json
+cost_tracker.json
+cache_stats.json
+command_cache.json
+profile.json
+
+# --- 데이터베이스 ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- 백업 / 마이그레이션 ---
+app_backup_*.py
+*.backup
+backup/
+migration_backups/
+
+# --- 빌드 결과물 (PyInstaller) ---
+build/
+dist/
+*.spec
+*.exe
+
+# --- 용량 큰 디렉토리 ---
+training_data/
+sinya_brain/
+sinya-web/
+SinYa AI/
+Sinya/
+chroma_db/
+vector_store/
+voice_db/
+MyVault/
+analysis_cache/
+session_cache/
+daily_reports/
+
+# --- 로그 ---
+logs/
+*.log
+*.log.*
+sinya_work.log
+learning_log.jsonl
+
+# --- Python 캐시 ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# --- 임시 파일 ---
+*.tmp
+*.temp
+temp_*.wav
+*.wav
+cap.png
+skills/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

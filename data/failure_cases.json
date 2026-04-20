@@ -1,0 +1,20 @@
+{
+  "318be0f31c": {
+    "error_type": "TimeoutError",
+    "action": "os_control",
+    "type": "앱_열기",
+    "count": 2,
+    "last_seen": "2026-04-10",
+    "recovery_hit": 1,
+    "fix_hints": []
+  },
+  "844b4b9972": {
+    "error_type": "SyntaxError",
+    "action": "self_update",
+    "type": "문서_작성",
+    "count": 1,
+    "last_seen": "2026-04-10",
+    "recovery_hit": 1,
+    "fix_hints": []
+  }
+}

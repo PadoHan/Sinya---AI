@@ -1,0 +1,63 @@
+{
+  "command_type": {
+    "앱_열기": {
+      "count": 3,
+      "success": 2,
+      "variations": {},
+      "common_targets": [],
+      "examples": [
+        "크롬 열어줘",
+        "카카오톡 켜줘",
+        "앱 실행 실패"
+      ]
+    },
+    "음악_재생": {
+      "count": 1,
+      "success": 1,
+      "variations": {},
+      "common_targets": [],
+      "examples": [
+        "유튜브 틀어줘"
+      ]
+    },
+    "문서_작성": {
+      "count": 1,
+      "success": 0,
+      "variations": {},
+      "common_targets": [],
+      "examples": [
+        "파이썬 코드 작성"
+      ]
+    },
+    "기타": {
+      "count": 3,
+      "success": 2,
+      "variations": {},
+      "common_targets": [],
+      "examples": [
+        "chrome open",
+        "timeout error",
+        "kakao open"
+      ]
+    }
+  },
+  "grammar_patterns": {
+    "어미_패턴": {
+      "줘": 3
+    }
+  },
+  "vocab_freq": {
+    "크롬": 1,
+    "열어줘": 1,
+    "카카오톡": 1,
+    "켜줘": 1,
+    "유튜브": 1,
+    "틀어줘": 1,
+    "실행": 1,
+    "실패": 1,
+    "파이썬": 1,
+    "코드": 1,
+    "작성": 1
+  },
+  "total_recorded": 8
+}

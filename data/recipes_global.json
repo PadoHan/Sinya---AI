@@ -1,0 +1,46 @@
+{
+  "볼륨_50으로_조정": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 500,
+        "y": 435
+      }
+    ],
+    "source": "local",
+    "use_count": 3,
+    "success_rate": 0.667,
+    "resolution": [
+      2880,
+      1800
+    ],
+    "added_at": "2026-04-10",
+    "last_used": "2026-04-10",
+    "tags": [
+      "볼륨"
+    ],
+    "shared": false
+  },
+  "volume_50": {
+    "steps": [
+      {
+        "action": "click",
+        "x": 500,
+        "y": 435
+      }
+    ],
+    "source": "local",
+    "use_count": 2,
+    "success_rate": 1.0,
+    "resolution": [
+      2880,
+      1800
+    ],
+    "added_at": "2026-04-10",
+    "last_used": "2026-04-10",
+    "tags": [
+      "기타"
+    ],
+    "shared": false
+  }
+}
